@@ -1,0 +1,151 @@
+/* Where It Goes — Volume Three of Ground Truth.
+   Ledger design carried from the Greenville Charities dossier page:
+   warm paper, ruled lines, IBM Plex, figures set like a filing. */
+:root{
+  --bg:#f6f6f3; --surface:#ffffff; --surface-2:#efefea;
+  --ink:#191c20; --ink-2:#454b52; --ink-3:#6d747c;
+  --line:#d9d9d2; --line-strong:#b9bbb2;
+  --accent:#8a5a00; --accent-ink:#6e4700; --accent-soft:#f3e8cf;
+  --good:#1e6b3c; --good-soft:#e2efe5;
+  --warn:#8a5a00; --warn-soft:#f5ecd4;
+  --none:#8c2f22; --none-soft:#f6e3df;
+  --agency:#33526e; --agency-soft:#e1eaf1;
+  --bar-track:#e4e4dc;
+  --flag-bg:#fbf7ec; --flag-line:#c9a94e;
+  --shadow:0 1px 2px rgba(20,22,26,.06),0 8px 24px rgba(20,22,26,.05);
+}
+@media (prefers-color-scheme: dark){
+  :root{
+    --bg:#131518; --surface:#1b1e22; --surface-2:#22262b;
+    --ink:#eceee9; --ink-2:#b9bec2; --ink-3:#8b9299;
+    --line:#31363c; --line-strong:#4a5057;
+    --accent:#d9a441; --accent-ink:#eec27a; --accent-soft:#2e2716;
+    --good:#7cc793; --good-soft:#1d2c21;
+    --warn:#d9a441; --warn-soft:#2e2716;
+    --none:#e08a7a; --none-soft:#33201c;
+    --agency:#93b8d4; --agency-soft:#1d2833;
+    --bar-track:#2b2f34;
+    --flag-bg:#241f12; --flag-line:#8a6d2a;
+    --shadow:0 1px 2px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+  }
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1060px;margin:0 auto;padding:0 20px 72px}
+a{color:var(--accent-ink);text-decoration-thickness:1px;text-underline-offset:2px}
+a:hover{text-decoration-thickness:2px}
+h1,h2,h3{font-family:"IBM Plex Serif",Georgia,serif;line-height:1.15}
+.mono{font-family:"IBM Plex Mono",ui-monospace,monospace}
+.topbar{display:flex;flex-wrap:wrap;gap:8px 18px;align-items:baseline;
+  padding:16px 0 12px;border-bottom:2px solid var(--ink);margin-bottom:28px}
+.topbar .brand{font-family:"IBM Plex Mono",monospace;font-size:12.5px;
+  letter-spacing:2.5px;text-transform:uppercase;color:var(--ink-2)}
+.topbar nav{margin-left:auto;display:flex;gap:16px;font-size:14px}
+.kicker{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:3px;
+  text-transform:uppercase;color:var(--accent);margin:0 0 8px}
+h1.title{font-size:clamp(34px,6vw,54px);margin:0 0 8px;letter-spacing:.5px}
+.lede{font-size:19px;color:var(--ink-2);max-width:44em;margin:0 0 6px}
+.stance{background:var(--flag-bg);border:1px solid var(--flag-line);
+  border-left:6px solid var(--flag-line);border-radius:8px;
+  padding:20px 22px;margin:26px 0;box-shadow:var(--shadow)}
+.stance p{margin:0 0 8px;font-family:"IBM Plex Serif",Georgia,serif;font-size:20px}
+.stance .attr{font-family:"IBM Plex Sans",sans-serif;font-size:13.5px;color:var(--ink-2);margin:0}
+.stamp{display:inline-block;font-family:"IBM Plex Mono",monospace;font-size:11.5px;
+  letter-spacing:1.5px;text-transform:uppercase;padding:4px 10px;border-radius:999px;
+  border:1.5px solid;white-space:nowrap}
+.stamp-full{color:var(--good);background:var(--good-soft);border-color:var(--good)}
+.stamp-partial{color:var(--warn);background:var(--warn-soft);border-color:var(--warn)}
+.stamp-none{color:var(--none);background:var(--none-soft);border-color:var(--none)}
+.stamp-agency{color:var(--agency);background:var(--agency-soft);border-color:var(--agency)}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:22px 24px;box-shadow:var(--shadow)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:16px;margin:18px 0}
+.orgcard{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:18px 20px;box-shadow:var(--shadow);display:flex;flex-direction:column;gap:8px}
+.orgcard h3{margin:0;font-size:20px}
+.orgcard h3 a{color:var(--ink);text-decoration:none}
+.orgcard h3 a:hover{text-decoration:underline}
+.orgcard .ident{color:var(--ink-2);font-size:14.5px;margin:0}
+.orgcard .fy{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--ink-3)}
+.orgcard .go{margin-top:auto;font-size:14.5px}
+table.map{width:100%;border-collapse:collapse;background:var(--surface);
+  border:1px solid var(--line);border-radius:12px;overflow:hidden;box-shadow:var(--shadow)}
+table.map th,table.map td{padding:11px 14px;border-bottom:1px solid var(--line);
+  text-align:left;font-size:15px;vertical-align:top}
+table.map th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--ink-2);background:var(--surface-2)}
+table.map tr:last-child td{border-bottom:none}
+.feature{border:2px solid var(--flag-line);background:var(--flag-bg)}
+.feature h2{margin-top:0}
+.docket{border:2px solid var(--ink);border-radius:12px;background:var(--surface);
+  padding:22px 24px;box-shadow:var(--shadow);margin-bottom:22px}
+.docket .caseno{font-family:"IBM Plex Mono",monospace;font-size:12.5px;letter-spacing:2px;
+  text-transform:uppercase;color:var(--ink-3)}
+.docket h1{font-size:clamp(28px,4.5vw,40px);margin:6px 0 10px}
+.docket dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:6px 26px;margin:12px 0 0}
+.docket dt{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--ink-3)}
+.docket dd{margin:0 0 8px;font-size:15.5px}
+.snapshot{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;margin:0 0 26px}
+.tile{background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--accent);
+  border-radius:10px;padding:14px 16px;box-shadow:var(--shadow)}
+.tile .lab{font-family:"IBM Plex Mono",monospace;font-size:11.5px;letter-spacing:1.5px;
+  text-transform:uppercase;color:var(--ink-3)}
+.tile .big{font-family:"IBM Plex Serif",Georgia,serif;font-size:27px;margin:4px 0 2px}
+.tile .note{font-size:13px;color:var(--ink-2)}
+.exhibit{background:var(--surface);border:1px solid var(--line);border-radius:12px;
+  padding:20px 24px;margin-bottom:18px;box-shadow:var(--shadow)}
+.exhibit .ehead{display:flex;align-items:center;gap:14px;border-bottom:1px solid var(--line);
+  padding-bottom:10px;margin-bottom:12px}
+.letter{font-family:"IBM Plex Serif",Georgia,serif;font-size:22px;font-weight:700;
+  border:2.5px solid var(--ink);border-radius:6px;width:44px;height:44px;flex:0 0 44px;
+  display:flex;align-items:center;justify-content:center;transform:rotate(-3deg)}
+.letter.gold{border-color:var(--accent);color:var(--accent)}
+.exhibit h2{margin:0;font-size:21px}
+.exhibit .esub{color:var(--ink-2);font-size:14px;margin:2px 0 0}
+table.rows{width:100%;border-collapse:collapse;margin:8px 0}
+table.rows th,table.rows td{padding:8px 10px;border-bottom:1px solid var(--line);
+  text-align:left;font-size:15.5px;vertical-align:top}
+table.rows tr:last-child th,table.rows tr:last-child td{border-bottom:none}
+table.rows td.num,table.rows th.num{text-align:right;font-family:"IBM Plex Mono",monospace;
+  font-size:14.5px;white-space:nowrap}
+table.rows th{font-weight:600}
+.cite{border-top:1px dashed var(--line-strong);margin-top:14px;padding-top:9px;
+  font-size:13px;color:var(--ink-3)}
+.cite .clab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:1.5px;
+  text-transform:uppercase}
+.statuslabel{background:var(--warn-soft);border:1px dashed var(--warn);border-radius:8px;
+  padding:12px 16px;font-size:15px;margin:10px 0}
+.statuslabel .slab{font-family:"IBM Plex Mono",monospace;font-size:11px;letter-spacing:1.5px;
+  text-transform:uppercase;display:block;margin-bottom:4px;color:var(--warn)}
+.statuslabel.none{background:var(--none-soft);border-color:var(--none)}
+.statuslabel.none .slab{color:var(--none)}
+.statuslabel.agency{background:var(--agency-soft);border-color:var(--agency)}
+.statuslabel.agency .slab{color:var(--agency)}
+.centbar{display:flex;height:30px;border-radius:6px;overflow:hidden;border:1px solid var(--line-strong);margin:10px 0 6px}
+.centbar div{height:100%}
+.cb-prog{background:#2e7d46}.cb-mgmt{background:#c9a94e}.cb-fund{background:#8c2f22}
+.cb-legend{font-size:13.5px;color:var(--ink-2);display:flex;flex-wrap:wrap;gap:6px 18px}
+.dot{display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+.news{list-style:none;margin:6px 0;padding:0}
+.news li{padding:10px 0;border-bottom:1px solid var(--line)}
+.news li:last-child{border-bottom:none}
+.news .nd{font-family:"IBM Plex Mono",monospace;font-size:12.5px;color:var(--accent);letter-spacing:.5px}
+.news p{margin:3px 0 0;font-size:15.5px}
+.news .nsrc{font-size:13px;color:var(--ink-3)}
+footer{border-top:2px solid var(--ink);margin-top:40px;padding-top:18px;
+  color:var(--ink-2);font-size:14.5px}
+footer .credit{font-family:"IBM Plex Serif",Georgia,serif;font-size:16px;color:var(--ink)}
+.section-h{font-size:26px;margin:36px 0 6px}
+.small{font-size:14px;color:var(--ink-2)}
+.backlink{font-size:14.5px}
+/* The Ground Truth mark — the boot print, in the corner of every page
+   (Bryan's standing instruction, Dec 4, 2026: the mark goes on EVERY page). */
+.gtmark{position:fixed;right:14px;bottom:14px;width:58px;height:58px;border-radius:13px;
+  overflow:hidden;border:2px solid var(--flag-line);box-shadow:var(--shadow);
+  z-index:60;background:var(--surface);display:block}
+.gtmark img{width:100%;height:100%;object-fit:cover;display:block}
+@media print{ .gtmark{display:none} }
+@media (max-width:560px){ .docket dl{grid-template-columns:1fr} .tile .big{font-size:23px} }
