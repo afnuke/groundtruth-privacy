@@ -77,6 +77,7 @@ table.map th,table.map td{padding:11px 14px;border-bottom:1px solid var(--line);
 table.map th{font-family:"IBM Plex Mono",monospace;font-size:12px;letter-spacing:1.5px;
   text-transform:uppercase;color:var(--ink-2);background:var(--surface-2)}
 table.map tr:last-child td{border-bottom:none}
+table.map .ident{color:var(--ink-2);font-size:13.5px}
 .feature{border:2px solid var(--flag-line);background:var(--flag-bg)}
 .feature h2{margin-top:0}
 .docket{border:2px solid var(--ink);border-radius:12px;background:var(--surface);
