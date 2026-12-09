@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Greenlink — Greenville's Bus System, By the Numbers</title>
+<!-- Why this page exists: Bryan asked for one big standalone page on Greenlink — Greenville's bus system — built from the research file of December 9, 2026. It is not part of City on Trial, not part of Where It Goes, and not an app. It stands on its own, in the hub's style, with every figure sourced on the page. -->
+<meta name="description" content="Greenlink, Greenville SC's bus system, by the numbers: who runs it, what it costs, where the money comes from, what a ride really costs, the adopted-but-unfunded expansion plan, and the OneFare change coming January 2, 2027. Every figure from the public record, sources named on the page.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://afnuke.github.io/groundtruth-privacy/greenlink/">
+<meta property="og:title" content="Greenlink — Greenville's Bus System, By the Numbers">
+<meta property="og:description" content="Who runs Greenville's bus system, what it costs, where the money comes from, and what happens next — every figure from the public record. A standalone Afnuke page.">
+<meta property="og:image" content="https://afnuke.github.io/groundtruth-privacy/greenlink/greenlink-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Greenlink — Greenville's Bus System, By the Numbers">
+<meta name="twitter:description" content="Who runs Greenville's bus system, what it costs, where the money comes from, and what happens next — every figure from the public record.">
+<meta name="twitter:image" content="https://afnuke.github.io/groundtruth-privacy/greenlink/greenlink-card.png">
+<style>
+  :root { --bg:#17181c; --card:#22242b; --amber:#f5b921; --teal:#5ec8b4; --text:#f2f0eb; --dim:#b9b6ad; --line:#34363f; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: Georgia, 'Times New Roman', serif; line-height: 1.55; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 40px 20px 60px; }
+  header { text-align: center; padding: 30px 0 10px; }
+  header .brand { font-size: 15px; letter-spacing: 6px; color: var(--amber); text-transform: uppercase; }
+  header h1 { font-size: 44px; margin: 8px 0 6px; }
+  header .tag { color: var(--dim); font-size: 18px; font-style: italic; }
+  .rule { border: none; border-top: 1px solid #3a3d46; margin: 28px 0; }
+  .card { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 26px 24px; margin-bottom: 22px; }
+  .card h2 { font-size: 28px; margin-bottom: 2px; }
+  .card .sub { color: var(--amber); font-size: 17px; font-style: italic; margin-bottom: 12px; }
+  .card p { color: var(--text); font-size: 16.5px; margin-bottom: 12px; }
+  .card a { color: var(--amber); }
+  .status { display: inline-block; font-family: Arial, sans-serif; font-size: 12.5px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--amber); border: 1px solid var(--amber); border-radius: 999px; padding: 4px 12px; margin-bottom: 14px; }
+  .btn { display: inline-block; font-family: Arial, sans-serif; font-weight: bold; font-size: 16px; background: var(--amber); color: #17181c; text-decoration: none; padding: 12px 22px; border-radius: 10px; margin-top: 4px; }
+  .fine { color: var(--dim); font-size: 14px; margin-top: 10px; }
+  .stats { display: flex; flex-wrap: wrap; gap: 14px; margin: 6px 0 4px; }
+  .stat { flex: 1 1 160px; background: #1b1d23; border: 1px solid var(--line); border-radius: 12px; padding: 16px 14px; text-align: center; }
+  .stat .num { font-size: 26px; color: var(--amber); }
+  .stat .num.teal { color: var(--teal); }
+  .stat .lbl { color: var(--dim); font-size: 13px; font-family: Arial, sans-serif; letter-spacing: 1px; text-transform: uppercase; margin-top: 4px; }
+  table { width: 100%; border-collapse: collapse; margin: 10px 0 14px; font-family: Arial, sans-serif; }
+  th, td { padding: 9px 10px; border-bottom: 1px solid var(--line); text-align: left; font-size: 15px; vertical-align: top; }
+  th { color: var(--amber); font-size: 12.5px; letter-spacing: 1.2px; text-transform: uppercase; }
+  td.num, th.num { text-align: right; white-space: nowrap; }
+  tr:last-child td { border-bottom: none; }
+  .bar-row { display: flex; align-items: center; gap: 12px; margin: 8px 0; font-family: Arial, sans-serif; }
+  .bar-row .bl { flex: 0 0 168px; font-size: 14px; color: var(--text); }
+  .bar-row .bt { flex: 1; background: #1b1d23; border: 1px solid var(--line); border-radius: 6px; height: 20px; overflow: hidden; }
+  .bar-row .bf { height: 100%; background: var(--amber); }
+  .bar-row .bf.teal { background: var(--teal); }
+  .bar-row .bf.soft { background: #7d7461; }
+  .bar-row .bv { flex: 0 0 44px; font-size: 15px; color: var(--amber); text-align: right; }
+  .vs { display: flex; flex-wrap: wrap; gap: 14px; margin: 10px 0; }
+  .vs .side { flex: 1 1 200px; background: #1b1d23; border: 1px solid var(--line); border-radius: 12px; padding: 18px 14px; text-align: center; }
+  .vs .side .num { font-size: 34px; color: var(--amber); }
+  .vs .side.teal .num { color: var(--teal); }
+  .vs .side .lbl { color: var(--dim); font-size: 13px; font-family: Arial, sans-serif; letter-spacing: 1px; text-transform: uppercase; margin-top: 4px; }
+  .doclist { list-style: none; }
+  .doclist li { margin-bottom: 10px; font-size: 16.5px; }
+  .doclist .d { color: var(--dim); font-size: 14.5px; }
+  .hero { width: 100%; height: auto; display: block; border-radius: 14px; border: 1px solid var(--line); }
+  .cap { text-align: center; color: var(--dim); font-size: 14.5px; font-style: italic; margin-top: 10px; }
+  footer { text-align: center; color: var(--dim); font-size: 14.5px; padding-top: 8px; }
+  footer a { color: var(--amber); text-decoration: none; }
+  @media (max-width: 560px) { .bar-row .bl { flex-basis: 118px; font-size: 13px; } header h1 { font-size: 36px; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header>
+    <div class="brand">Afnuke · Standalone</div>
+    <h1>Greenlink</h1>
+    <p class="tag">Greenville's bus system, by the numbers.</p>
+  </header>
+
+  <div style="margin: 6px 0 30px;">
+    <img class="hero" src="greenlink-card.png" alt="A route map drawn as spokes from one hub: Greenlink's routes radiate out of the Transit Center at 100 West McBee Avenue, downtown Greenville">
+    <p class="cap">Every Greenlink route runs through one hub — the Transit Center at 100 W. McBee Avenue. This page follows the system the same way: out from the center, along the record.</p>
+  </div>
+
+  <section class="card">
+    <span class="status">A standalone page · December 9, 2026</span>
+    <h2>What this page is</h2>
+    <p class="sub">Not a volume. Not an app. The bus system, on the record.</p>
+    <p>Greenlink is the bus system Greenville County rides — to work, to the doctor, to school, to the store. It is also a public system, which means its numbers are public: filed with the federal government, budgeted in open meetings, voted on at the ballot box. This page puts those numbers in one place — what the system is, who runs it, what it costs, where the money comes from, and what happens next.</p>
+    <p>Every figure carries its source, named on the page. Where the record is a budget rather than an audited actual, the page says so. It presents the record and renders no verdict — the rider is the jury.</p>
+    <div class="stats">
+      <div class="stat"><div class="num">17</div><div class="lbl">Routes</div></div>
+      <div class="stat"><div class="num">996</div><div class="lbl">Stops</div></div>
+      <div class="stat"><div class="num">746,200</div><div class="lbl">Rides in FY2025</div></div>
+      <div class="stat"><div class="num teal">$14.71</div><div class="lbl">Cost of one ride</div></div>
+      <div class="stat"><div class="num teal">$1.07</div><div class="lbl">Average fare paid</div></div>
+      <div class="stat"><div class="num">33</div><div class="lbl">Buses in the fleet</div></div>
+    </div>
+    <p class="fine">Routes and stops: Greenlink's published GTFS feed, service period December 2026 – December 2027. Rides, cost per ride, and average fare: Federal Transit Administration National Transit Database (NTD), FY2025. Fleet: NTD, FY2024.</p>
+  </section>
+
+  <section class="card">
+    <span class="status">The system</span>
+    <h2>Who runs the bus</h2>
+    <p class="sub">Owned by the Transit Authority, run by the City</p>
+    <p>Greenlink is owned by the <strong>Greenville Transit Authority (GTA)</strong> and operated by the <strong>City of Greenville under contract to GTA</strong> — the city's own board page states it in one sentence. GTA was created in <strong>1974</strong> by ordinances of the City of Greenville and Greenville County, under South Carolina's Regional Transportation Authority Law.</p>
+    <p>A <strong>seven-member board</strong> governs it, on three-year staggered terms: two members appointed by Greenville City Council, two by Greenville County Council, and three by the Greenville County Legislative Delegation. The board meets monthly. <strong>James Keel</strong> serves as both the city's Public Transportation Director and GTA's Executive Director — he joined Greenlink in December 2015 and was selected to lead the agency in May 2019. The agency reports to the FTA's National Transit Database (agency 40053), on a fiscal year ending June 30.</p>
+    <p>The route map itself is young: the routes ran essentially unchanged for about thirty years until a 2017 operational analysis led to systemwide route changes in July 2019.</p>
+    <p class="fine">Sources: City of Greenville — GTA board page (boards.greenvillesc.gov); Sen. Tim Scott's office biography of James Keel; FTA National Transit Database.</p>
+  </section>
+
+  <section class="card">
+    <span class="status">The money</span>
+    <h2>What it costs, and who pays</h2>
+    <p class="sub">Three numbers — labeled for what they are</p>
+    <table>
+      <tr><th>Figure</th><th class="num">Amount</th><th>What it is</th></tr>
+      <tr><td>FY2024 operating expenses</td><td class="num">$9,730,572</td><td>Audited actual, as filed with the NTD</td></tr>
+      <tr><td>FY2025 operating cost</td><td class="num">~$11.0M</td><td>Actual, from NTD filings</td></tr>
+      <tr><td>FY2025/26 budget</td><td class="num">$12.7M</td><td>Forward budget, approved by the GTA Board</td></tr>
+    </table>
+    <p>The first two are closed-year actuals; the third is a plan. Any honest page labels which kind of number it is showing — so this one does.</p>
+    <p><strong>Where the operating money came from in FY2025</strong> (share of operating funds, NTD):</p>
+    <div class="bar-row"><span class="bl">Federal government</span><span class="bt"><span class="bf" style="display:block;width:46%"></span></span><span class="bv">46%</span></div>
+    <div class="bar-row"><span class="bl">Local — city &amp; county</span><span class="bt"><span class="bf" style="display:block;width:37%"></span></span><span class="bv">37%</span></div>
+    <div class="bar-row"><span class="bl">Other directly generated</span><span class="bt"><span class="bf soft" style="display:block;width:10%"></span></span><span class="bv">10%</span></div>
+    <div class="bar-row"><span class="bl">Fares</span><span class="bt"><span class="bf teal" style="display:block;width:7%"></span></span><span class="bv">7%</span></div>
+    <div class="bar-row"><span class="bl">State government</span><span class="bt"><span class="bf soft" style="display:block;width:2%"></span></span><span class="bv">2%</span></div>
+    <p class="fine">Shares as computed from NTD filings by nationaltransitdatabase.org; components are rounded. Counting the in-kind services the city provides — accounting, procurement, legal, HR — the City and County together provide more than half the annual budget (Councilwoman Dorothy Dowe's newsletter, reporting the board-approved figures).</p>
+    <p><strong>What the operating dollar buys</strong> (FY2024, NTD): labor takes 67.1 cents of it ($6,529,010), materials and supplies 16.4 cents ($1,593,524), and other operating expenses 16.5 cents ($1,608,038). Purchased transportation is $0 — Greenlink runs its service in-house rather than contracting it out.</p>
+    <p><strong>What one ride costs:</strong></p>
+    <div class="vs">
+      <div class="side"><div class="num">$14.71</div><div class="lbl">Operating cost per ride, FY2025</div></div>
+      <div class="side teal"><div class="num">$1.07</div><div class="lbl">Average fare collected per ride</div></div>
+    </div>
+    <p>Of that $14.71, $13.64 is public subsidy. Fares covered <strong>7.3%</strong> of the cost of running the service in FY2025 — about seven cents of every dollar. That is not a Greenville peculiarity to hide; it is how American bus systems are built. The farebox was never the engine. The public money is the engine, which is exactly why the public record matters.</p>
+    <p class="fine">Sources: FTA NTD 2024 Annual Agency Profile, Greenville Transit Authority; NTD data as computed at nationaltransitdatabase.org (FY2025).</p>
+  </section>
+
+  <section class="card">
+    <span class="status">The service</span>
+    <h2>Where it goes, and when</h2>
+    <p class="sub">Seventeen routes, one hub, six days a week</p>
+    <p>Greenlink's network is hub-and-spoke: <strong>17 routes and 996 stops</strong>, and everything pulses through the <strong>Transit Center at 100 W. McBee Avenue</strong> downtown. Ten routes serve downtown corridors — Pleasantburg Drive, White Horse Road, Wade Hampton Boulevard, Laurens Road among them — connector routes run to Simpsonville and down Woodruff Road, and the Main Street trolley rolls free.</p>
+    <p><strong>Hours:</strong> Monday through Saturday. Weekday service runs from about 5:30 in the morning, with the last departure out of the Transit Center at 10:30 at night; Saturdays run shorter, about 8:30 AM to 6:30 PM. <strong>There is no Sunday service.</strong></p>
+    <p><strong>Frequency:</strong> the base rhythm is <strong>hourly</strong> on most routes — miss the bus and the wait is an hour. The Greenville Journal has reported that four routes (502, 507, 509, 602) moved to every 30 minutes at peak hours starting February 2, 2026, using new battery-electric buses; that report has not yet been confirmed against Greenlink's own published timetables, and this page flags it rather than settling it.</p>
+    <p><strong>Fares today</strong> (the city's Passes &amp; Fares page):</p>
+    <table>
+      <tr><th>Ride</th><th class="num">Fare</th></tr>
+      <tr><td>Standard single ride</td><td class="num">$1.50</td></tr>
+      <tr><td>Seniors 65+, Medicare cardholders, passengers with disabilities, veterans</td><td class="num">$0.75</td></tr>
+      <tr><td>Students / youth 6–17 (children 5 and under free)</td><td class="num">$1.25</td></tr>
+      <tr><td>Downtown trolley</td><td class="num">Free</td></tr>
+      <tr><td>GAP paratransit, one way</td><td class="num">$3.00</td></tr>
+      <tr><td>Passes — 1-day / 7-day / 31-day / 20-ride</td><td class="num">$5.00 / $12.50 / $50.00 / $27.00</td></tr>
+    </table>
+    <p>Riders pay cash on board or by Umo app and smartcard; passes are sold at the Transit Center information booth. These fares change on January 2, 2027 — that story is below.</p>
+    <p class="fine">Sources: Greenlink GTFS feed (Dec 7, 2026 research pass); City of Greenville — Passes &amp; Fares; Greenville Journal (peak frequency, as flagged).</p>
+  </section>
+
+  <section class="card">
+    <span class="status">Ridership</span>
+    <h2>Who's riding</h2>
+    <p class="sub">Down a little on the year, back above the line in the latest month</p>
+    <div class="stats">
+      <div class="stat"><div class="num">779,381</div><div class="lbl">Rides, FY2024</div></div>
+      <div class="stat"><div class="num">746,200</div><div class="lbl">Rides, FY2025 (−4.3%)</div></div>
+      <div class="stat"><div class="num teal">97%</div><div class="lbl">Of 2019's riders, thru Oct 2026</div></div>
+    </div>
+    <p>FY2024's 779,381 trips split into 762,694 on the bus and 16,687 on demand-response service — an average of 2,746 boardings on a weekday and 1,681 on a Saturday. FY2025 came in at 746,200, down 4.3%.</p>
+    <p>The longer view cuts the other way, and both halves belong in the picture: through October 2026 the system is carrying <strong>97% of its 2019 ridership while running 123% of its 2019 service</strong> — the service came back; the riders have not fully followed. And the most recent month on record, October 2026, ran at <strong>105.2% of October 2019</strong>. The annual trend is still slightly down; the latest month is above the pre-pandemic line.</p>
+    <p>Greenlink's filed service area covers <strong>202,390 people over 94 square miles</strong> — inside a Greenville urbanized area of 387,271 people, in a county larger than both. Whole communities inside the county, Greer most plainly, have no fixed-route bus at all.</p>
+    <p class="fine">Sources: FTA NTD 2024 Annual Agency Profile; NTD monthly data as computed at nationaltransitdatabase.org, through October 2026.</p>
+  </section>
+
+  <section class="card">
+    <span class="status">The capital story</span>
+    <h2>A new home, bought in the open</h2>
+    <p class="sub">Fifty million dollars, and a ten-million-dollar land sale</p>
+    <p>In December 2024, Greenlink opened its new <strong>Operations &amp; Maintenance Facility at 205 Arcadia Drive</strong> — total cost approximately <strong>$50 million</strong>, eight years in the making. It replaced an 11,000-square-foot site on Augusta Street and was sized for a bigger future: the plans described an 18,000 sq ft operations building, a 42,000 sq ft maintenance building, and parking for up to 84 buses.</p>
+    <p>The funding stack, as reported by Councilwoman Dowe: an $11M FTA grant in 2018, a $1.4M city match, county-donated land valued at $1.35M, $10.9M from the CARES Act, $10.8M in further federal grants, $5.8M in SCDOT contributions — and the proceeds of selling the old facility. The old Augusta Street site sold to Thalweg Capital Management LLC for <strong>$10 million</strong>.</p>
+    <p>The smaller capital story runs through 2029: a roughly <strong>$9.5 million Bus Stop Improvement Program</strong> (a 2022 federal RAISE grant) is bringing stops toward ADA standard with shelters, benches, and lighting — as of Greenlink's October 12, 2026 update to City Council, <strong>45 shelters installed and 113 benches upgraded</strong>, with 57 more stops slated for construction in fall 2026. And in July 2026, a <strong>$4 million federal BUILD grant</strong> arrived to fund design planning for the downtown transit center — design money, not operating money, and this page labels it that way.</p>
+    <p class="fine">Sources: WHNS / Fox Carolina (facility opening, Dec 19, 2024); Upstate Business Journal (Augusta Street sale); Councilwoman Dorothy Dowe's newsletter (funding stack); Greenlink update to Greenville City Council, Oct 12, 2026.</p>
+  </section>
+
+  <section class="card">
+    <span class="status">The plan &amp; the vote</span>
+    <h2>The plan the county adopted — and didn't fund</h2>
+    <p class="sub">October 22, 2026: adopted unanimously. November 3, 2026: the money said no.</p>
+    <p>On <strong>October 22, 2026</strong>, the GTA board adopted the <strong>2026 Transit Development Plan</strong> unanimously. The plan came out of a benefit-cost and public-input process with 1,800 participants, and it names six improvement areas in priority order: <strong>(1) Pleasantburg Drive, (2) Pelham Road, (3) Woodruff Road / Mauldin, (4) Travelers Rest, (5) Berea, (6) Southwest Greenville</strong>. Full build-out grows the fixed-route network from 118.3 to 152.2 unique roadway miles — <strong>up 28.6%</strong> — at roughly <strong>$11 million in capital</strong> (about eleven more buses) and about <strong>$2.19 million a year</strong> in added operating cost, with 21 additional staff. The plan sequences by priority, not by dates, because the funding was never secured.</p>
+    <p>Two weeks later, on <strong>November 3, 2026</strong>, Greenville County voters rejected the 1% capital-project sales tax: <strong>108,383 no to 102,059 yes — 51.5% to 48.5%</strong>. The tax would have raised up to $1.1 billion over up to eight years: up to $990M for roads, up to $77M for greenbelts, and <strong>up to $33M — 3% — for mass transit</strong>, defined in the ordinance as this very Transit Development Plan, "including improved frequency and enhanced routes." A companion $150M bond question failed too, by a few hundred votes. It was the county's fourth rejection of such a tax in about 25 years.</p>
+    <p>Fairness asks for the other half of the record too: in June 2026, County Council passed its budget and <strong>voted down an amendment that would have cut $2 million from Greenlink</strong>. The county held the line in June. The voters said no in November. Both are the record.</p>
+    <p>So the plan stands as adopted policy, and its ~$11M capital and ~$2.19M a year have no identified local source. The plan is real. The money, so far, is not.</p>
+    <p class="fine">Sources: Greenville News (plan adoption, Oct 22, 2026; expansion coverage, June 18, 2026); Greenville County certified election results, Nov 3, 2026; Fox Carolina (June 16, 2026 county budget vote).</p>
+  </section>
+
+  <section class="card">
+    <span class="status">Coming January 2, 2027</span>
+    <h2>OneFare: the fare changes</h2>
+    <p class="sub">Cheaper for the card in your pocket, dearer for the cash in your hand</p>
+    <p>On September 24, 2026, the GTA board approved <strong>OneFare</strong>, a new fare system that takes effect <strong>January 2, 2027</strong>. The standard fare rises from $1.50 to <strong>$2.00</strong> — and what you pay stops depending only on the ride, and starts depending on how you pay for it:</p>
+    <table>
+      <tr><th>How you pay</th><th>What changes Jan 2</th></tr>
+      <tr><td>OneFare card / Umo app</td><td>$2.00 a ride, <strong>two free transfers within two hours</strong>, and automatic fare caps: <strong>$5 a day, $15 a week, $50 a month</strong> — you never pay past the cap.</td></tr>
+      <tr><td>Tap-to-pay (bank card / phone)</td><td>$2.00 a ride, one free transfer within 90 minutes, no caps.</td></tr>
+      <tr><td>Cash</td><td><strong>$2.00 every boarding. No transfers at all.</strong> A two-bus trip costs $4 in cash — and $2 on a card.</td></tr>
+      <tr><td>Discounted tier</td><td>$1.00 fare, caps $2.50 / $7.50 / $25. Students: $1.50, caps $4 / $12 / $42.</td></tr>
+      <tr><td>GAP paratransit</td><td>$3.00 flat becomes distance-based, <strong>$4–$6</strong>.</td></tr>
+    </table>
+    <p>GTA's case for the change is on the record, and it belongs here: more than 75% of riders buy at least one transfer per trip, and on the agency's numbers those riders would see no increase under OneFare — the caps and free transfers do the work. Free Umo cards for new accounts were handed out at the Transit Center from November 27, 2026 through January 2, 2027.</p>
+    <p>The measurement to keep after January 2 is a simple one: who actually ends up paying $4 for a two-bus trip — and whether the free-card push reached the cash riders it affects most.</p>
+    <p class="fine">Sources: City of Greenville release, Nov 25, 2026; Post and Courier Greenville (OneFare approval).</p>
+  </section>
+
+  <section class="card">
+    <span class="status">Pressure points</span>
+    <h2>Stated plainly, without the hammer</h2>
+    <p class="sub">Measurements first — the reader draws the conclusions</p>
+    <p><strong>The map is smaller than the county.</strong> Greenlink's filed service area is 94 square miles. The urbanized area alone holds 387,271 people; the county holds more. Communities like Greer sit inside the county and outside the map entirely — the expansion plan's own regional studies are the agency's acknowledgment of that edge.</p>
+    <p><strong>The week has a hole in it.</strong> No Sunday service, and the evening ends early. Greenville's workforce runs heavy on retail, food service, and healthcare shifts; a system that stops Saturday evening and stays stopped until Monday morning is a schedule gap, not a detail.</p>
+    <p><strong>The electric buses' quiet miles.</strong> Greenlink bought ten battery-electric buses with federal grants. In FY2025, electric and hydrogen buses ran about <strong>1% of the system's bus miles</strong> (the U.S. bus average is 3%). The buses exist; the miles, so far, mostly don't — a measurement, not an accusation, since deployment timing and the move to the new facility explain part of it. The manufacturer, Proterra, went bankrupt in 2023 and its bus business was sold to Phoenix Motorcars, so parts and support now run through a successor company — a pressure point Greenlink shares with agencies nationwide. No source reports Greenlink buses sidelined over it, and this page doesn't imply otherwise.</p>
+    <p><strong>Against its peers</strong> (FY2025, NTD — Columbia's COMET and Charleston's CARTA):</p>
+    <table>
+      <tr><th>System</th><th class="num">Rides</th><th class="num">Cost / ride</th><th class="num">Fare recovery</th><th class="num">Rides per resident</th></tr>
+      <tr><td>Greenlink (Greenville)</td><td class="num">746,200</td><td class="num">$14.71</td><td class="num">7.3%</td><td class="num">3.69</td></tr>
+      <tr><td>The COMET (Columbia)</td><td class="num">2,060,000</td><td class="num">$13.64</td><td class="num">15.4%</td><td class="num">5.71</td></tr>
+      <tr><td>CARTA (Charleston)</td><td class="num">2,320,000</td><td class="num">$11.28</td><td class="num">16.9%</td><td class="num">5.7</td></tr>
+    </table>
+    <p>Read fairly, the table says something specific: Columbia and Charleston carry roughly three times the riders and recover two to three times the share from fares — and both have dedicated local revenue streams of the kind Greenville County has now voted down four times. Greenlink's cost per ride sits within about a dollar of Columbia's. The gap in this table reads as funding and scale, not effort per dollar. A 2016 Piedmont Health Foundation study (on 2015 data, and dated as such) found Greenlink received $3.76 per capita in local funds while the next-lowest peer, Charleston, received $17.79 — the study the local debate still stands on, and the FY2025 local share of 37% shows the direction since.</p>
+    <p class="fine">Sources: FTA NTD via nationaltransitdatabase.org (peer figures, FY2025; electric mileage share, FY2025); Piedmont Health Foundation, Greenlink Funding Study (2016); Wikipedia / Canary Media (Proterra, 2023).</p>
+  </section>
+
+  <section class="card">
+    <span class="status">Sources &amp; corrections</span>
+    <h2>The receipts, and the open door</h2>
+    <p class="sub">Every figure above, from the record it came from</p>
+    <ul class="doclist">
+      <li><a href="https://boards.greenvillesc.gov/board/1819">City of Greenville — GTA board page</a> <span class="d">— who runs Greenlink, the 1974 creation, the board's makeup.</span></li>
+      <li><a href="https://www.greenvillesc.gov/passes-fares">City of Greenville — Passes &amp; Fares</a> <span class="d">— today's fares and passes, the Transit Center.</span></li>
+      <li><a href="https://www.transit.dot.gov/sites/fta.dot.gov/files/transit_agency_profile_doc/2024/40053.pdf">FTA National Transit Database — 2024 Agency Profile, GTA</a> <span class="d">— FY2024 actuals: expenses, funding, fleet, ridership.</span></li>
+      <li><a href="https://nationaltransitdatabase.org/agency/greenville-greenlink-40053">nationaltransitdatabase.org — Greenlink</a> <span class="d">— FY2025 figures, funding mix, cost per ride, and the peer numbers for The COMET and CARTA.</span></li>
+      <li>Greenville News <span class="d">— the Transit Development Plan's adoption (Oct 22, 2026) and the expansion's price tag (June 18, 2026).</span></li>
+      <li>Greenville County certified results <span class="d">— the November 3, 2026 penny-tax count: 108,383 no, 102,059 yes.</span></li>
+      <li>City of Greenville release, Nov 25, 2026, and Post and Courier Greenville <span class="d">— OneFare: the approval, the fare tables, the January 2, 2027 start.</span></li>
+      <li>WHNS / Fox Carolina; Upstate Business Journal; Councilwoman Dorothy Dowe's newsletter <span class="d">— the Arcadia Drive facility, the Augusta Street sale, the budget and the funding stack.</span></li>
+    </ul>
+    <p><strong>The corrections door is open.</strong> If a figure on this page is wrong — a number, a date, a name — say so at <a href="mailto:afnuke@gmail.com">afnuke@gmail.com</a> and it gets fixed in the open, on this page, with the correction noted. That is the standing rule of all of this work: the record, corrected openly, outranks being right the first time.</p>
+    <p class="fine">Compiled December 9, 2026, from public sources only. Figures are as filed, budgeted, or reported by the source named beside each; where sources disagreed, the disagreement is flagged on the page rather than resolved by preference.</p>
+  </section>
+
+  <hr class="rule">
+
+  <footer>
+    <p><a href="../hub/">← Back to the Ground Truths hub</a></p>
+    <p style="margin-top:10px">Bryan Lee (AFnuke) / AI collaboration.</p>
+    <p style="margin-top:6px">Built by Bryan Lee (Afnuke), in AI collaboration. © 2026 Afnuke. All rights reserved.</p>
+  </footer>
+
+</div>
+
+<!-- xpromo-footer -->
+<div class="xpromo" style="text-align:center;padding:20px 12px;border-top:2px solid #444;margin-top:36px;font-size:15px;line-height:1.6">
+<p><strong>Ground Truth</strong> &middot; <a href="../hub/">Volume One: The Apps</a> &middot; <a href="../cityontrial/">Volume Two: City on Trial</a> &middot; <a href="../whereitgoes/">Volume Three: Where It Goes</a></p>
+<p>This page stands apart from the three volumes — one standalone page on Greenville's bus system. Every volume lives on the <a href="../hub/">hub</a> &mdash; Bryan Lee (AFnuke) / AI collaboration</p>
+</div>
+</body>
+</html>
