@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630" role="img" aria-label="Greenlink — Greenville's bus system, by the numbers. A route map drawn as spokes from the Transit Center at 100 W. McBee Avenue.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#102c30"/>
+      <stop offset="0.55" stop-color="#142326"/>
+      <stop offset="1" stop-color="#17181c"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <!-- route spokes from the hub at (855,300) -->
+  <g stroke-linecap="round" stroke-width="5" opacity="0.9">
+    <line x1="855" y1="300" x2="545" y2="187" stroke="#f5b921"/>
+    <line x1="855" y1="300" x2="787" y2="-22" stroke="#f5b921"/>
+    <line x1="855" y1="300" x2="940" y2="-18" stroke="#f08c5a"/>
+    <line x1="855" y1="300" x2="1180" y2="590" stroke="#5ec8b4"/>
+    <line x1="855" y1="300" x2="700" y2="620" stroke="#f08c5a"/>
+    <line x1="855" y1="300" x2="492" y2="512" stroke="#96b4f0"/>
+    <line x1="855" y1="300" x2="450" y2="358" stroke="#96b4f0"/>
+    <line x1="855" y1="300" x2="443" y2="315" stroke="#5ec8b4"/>
+  </g>
+  <g fill="#f2f0eb">
+    <circle cx="660" cy="230" r="4.5" opacity="0.85"/><circle cx="815" cy="110" r="4.5" opacity="0.85"/>
+    <circle cx="905" cy="105" r="4.5" opacity="0.85"/><circle cx="1015" cy="442" r="4.5" opacity="0.85"/>
+    <circle cx="790" cy="455" r="4.5" opacity="0.85"/><circle cx="610" cy="415" r="4.5" opacity="0.85"/>
+    <circle cx="600" cy="340" r="4.5" opacity="0.85"/><circle cx="620" cy="312" r="4.5" opacity="0.85"/>
+  </g>
+  <g>
+    <circle cx="545" cy="187" r="7" fill="#f5b921"/><circle cx="1180" cy="590" r="7" fill="#5ec8b4"/>
+    <circle cx="700" cy="620" r="7" fill="#f08c5a"/><circle cx="492" cy="512" r="7" fill="#96b4f0"/>
+    <circle cx="450" cy="358" r="7" fill="#96b4f0"/><circle cx="443" cy="315" r="7" fill="#5ec8b4"/>
+  </g>
+  <!-- hub -->
+  <circle cx="855" cy="300" r="26" fill="#f5b921"/>
+  <circle cx="855" cy="300" r="15" fill="#17181c"/>
+  <circle cx="855" cy="300" r="6" fill="#f2f0eb"/>
+  <!-- text -->
+  <text x="58" y="140" font-family="Arial, sans-serif" font-weight="bold" font-size="25" letter-spacing="6" fill="#f5b921">AFNUKE · STANDALONE</text>
+  <text x="54" y="252" font-family="Georgia, 'Times New Roman', serif" font-weight="bold" font-size="104" fill="#f2f0eb">Greenlink</text>
+  <text x="58" y="322" font-family="Georgia, 'Times New Roman', serif" font-size="37" fill="#b9b6ad">Greenville's bus system,</text>
+  <text x="58" y="370" font-family="Georgia, 'Times New Roman', serif" font-size="37" fill="#b9b6ad">by the numbers.</text>
+  <text x="58" y="545" font-family="Georgia, 'Times New Roman', serif" font-size="24" fill="#96a8ac">Every figure from the public record.</text>
+  <text x="767" y="352" font-family="Arial, sans-serif" font-weight="bold" font-size="21" fill="#f2f0eb">TRANSIT CENTER</text>
+  <text x="767" y="380" font-family="Arial, sans-serif" font-weight="bold" font-size="21" fill="#b9b6ad">100 W. McBee Ave</text>
+</svg>
