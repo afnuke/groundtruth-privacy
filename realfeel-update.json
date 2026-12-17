@@ -1,6 +1,1 @@
-{
-  "versionCode": 7,
-  "versionName": "1.6",
-  "apkUrl": "https://github.com/afnuke/864-real-feel/releases/download/v1.6/RealFeel864V16.apk",
-  "notes": "New in 1.6: After-Dark Drop card, first-snow celebration with a one-time notification, and in-app update checks."
-}
+{"apkUrl":"https://github.com/afnuke/864-real-feel/releases/download/v1.7/RealFeel864V17.apk","notes":"New in 1.7: the first-snow celebration now needs a real snowfall (a tenth of an inch or more) with temperatures cold enough to hold it — a trace in the feed no longer triggers the banner, the falling snow, or the notification.","versionCode":8,"versionName":"1.7"}
