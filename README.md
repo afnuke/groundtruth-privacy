@@ -1,6 +1,6 @@
-# groundtruth-privacy
+# Ground Truth — Privacy Policy & Series Hub
 
-Privacy policy for the GroundTruth Android app.
+This repository holds the privacy policy for the GroundTruth Android app, and hosts the Ground Truth series hub — every app in the series, on one page: https://afnuke.github.io/groundtruth-privacy/hub/
 
 ## This whole repository is a collaboration
 
